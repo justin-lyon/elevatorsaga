@@ -1,0 +1,28 @@
+{
+  "name": "elevator-saga-local",
+  "version": "1.6.5",
+  "description": "The elevator programming game - Local development version",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080 --open=/index.html",
+    "dev": "live-server --port=8080 --open=/index.html --watch=.",
+    "test": "live-server --port=8081 --open=/test/index.html --no-browser",
+    "serve": "live-server --port=8080"
+  },
+  "keywords": [
+    "game",
+    "programming",
+    "elevator",
+    "javascript",
+    "education"
+  ],
+  "author": "Magnus Wolffelt and contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/magwo/elevatorsaga.git"
+  },
+  "dependencies": {
+    "live-server": "^1.2.2"
+  }
+}
