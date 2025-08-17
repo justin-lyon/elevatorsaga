@@ -191,7 +191,7 @@ $(function() {
             }
         });
 
-        var codeObj = editor.getCodeObj();
+        var codeObj = window.solution;
         console.log("Starting...");
         app.worldController.start(app.world, codeObj, window.requestAnimationFrame, autoStart);
     };
